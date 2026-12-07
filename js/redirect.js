@@ -1,4 +1,4 @@
 setTimeout(function() {
-    window.location.href = "Homepage.html";
+    window.location.href = "homepage.html";
   }, 3000);
   
