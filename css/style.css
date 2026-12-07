@@ -243,3 +243,34 @@ td {
   }
 }
 
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 9px 28px;
+  min-width: 225px;
+
+  background: #555254;
+  color: #ffffff;
+
+  border-radius: 30px;
+  text-decoration: none;
+
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+
+  transition: background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.contact-button:hover {
+  background: #777477;
+  transform: translateY(-2px);
+}
+
+.contact-icon {
+  font-size: 16px;
+}

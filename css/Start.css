@@ -42,10 +42,18 @@ body{
     background-image: linear-gradient(to bottom, #000000, #4b4848);
     
 }
-/* animattion */
+/* animation */
 .typewriter{
     animation: typeMsg 4s steps(40) 1s 1 normal both,
     cursorAnim 500ms steps(40) infinite normal;
+}
+.fading {
+    opacity: 0;
+    animation-name: fadeIn;
+    animation-duration: 3s;
+    animation-timing-function: ease-out;
+    animation-delay: 3s;
+    animation-fill-mode: forwards;
 }
 @keyframes typeMsg{
     from{
@@ -61,6 +69,12 @@ body{
     }
     to{
         border-right-color: transparent;
+    }
+}
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
 .overlay{
