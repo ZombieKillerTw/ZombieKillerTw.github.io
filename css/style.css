@@ -1,0 +1,245 @@
+body {
+    background-color: black;
+    display: grid;
+    justify-content: center;
+    color: white;
+    text-align: center;
+  }
+  
+  p{
+    font-size: larger;
+  }
+  .navbar {
+    padding: 3  0px;
+    background-color: black;
+  }
+  
+  .navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .nav-link {
+    font-size: 25px;
+    padding: 0 20px;
+    position: relative;
+  }
+  .nav-link:hover{
+    background-color: #FF4136;
+    box-shadow: 0px 0px 10px #FF4136;
+
+  }
+  .progress-bars-hidden {
+    transform: translateX(-100%);
+  }
+  
+  .progress-bars-show {
+    transform: translateX(0%);
+    transition: transform 1s ease-in-out;
+  }
+  
+  
+  .navbar-nav {
+    width: 100%;
+    justify-content: space-evenly;
+  }
+  .navunderline {
+    border-bottom: 1px solid white;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+  }
+  .underline{
+    position: relative;
+    border-bottom: 1px solid white;
+    width: 100%;
+  }
+
+  .HomeText {
+    margin-top: 100px; /* adjust this value as per your requirement */
+    position: relative;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: white;
+  }
+  
+  .HomeTextImg{
+    width: 80vw;
+    height: auto;
+    object-fit: scale-down;
+
+  }
+
+  .line{
+
+    position: relative;
+    width: 38vw;
+    margin: 0 auto;
+    border-right: 2px solid #ff6f61;
+    white-space: nowrap;
+    overflow: hidden;
+    transform: translateY(-50%);
+    object-fit: scale-down;
+}
+
+h1{
+  color: white;
+}
+
+.typewriter{
+  animation: typeMsg 4s steps(40) 1s 1 normal both,
+  cursorAnim 500ms steps(40) infinite normal;
+}
+@media only screen and (max-width: 768px) { /* Adjust font size for screens smaller than 768px */
+  .typewriter {
+      font-size: 20px;
+  }
+  h1{
+    font-size: 20px;
+  }
+  body{
+    margin-top: 50px;
+  }
+  .HomeText{
+    margin-top: 0px;
+  }
+  .HomeTextImg{
+    width: 100vw;
+
+  }
+  #photos .col-sm-4 {
+    width: 50%;
+  }
+  
+}
+
+
+@keyframes typeMsg{
+  from{
+      width: 0em;
+  }
+  to{
+      width: 12em;
+  }
+}
+@keyframes cursorAnim{
+  from{
+      border-right-color: #ff6f61;
+  }
+  to{
+      border-right-color: transparent;
+  }
+}
+table {
+  border-collapse: collapse;
+  color: white;
+  width: 100%;
+  height: 400px;
+  margin: auto;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+}
+
+.progress-bar {
+  background-color: #f2f2f2;
+  color: white;
+  text-align: right;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 10px;
+  height: 30px;
+  padding-left: 5px;
+  width: 0%;
+}
+
+.progress-bar-fill {
+  transition: width 6s;
+  
+}
+
+.progress-bar-Symfony {
+  background-color: #ff2d20;
+  box-shadow: 0 0 15px #ff2d20;
+}
+
+.progress-bar-htmlcss {
+  background-color: #f5a623;
+  box-shadow: 0 0 15px #f5a623;
+}
+
+.progress-bar-js {
+  background-color: #ff6a00;
+  box-shadow: 0 0 15px #ff6a00;
+}
+
+.progress-bar-Csharp {
+  background-color: #16a085;
+  box-shadow: 0 0 15px #16a085;
+}
+
+.progress-bar-python {
+  color: white;
+  background-color: #8e44ad;
+  box-shadow: 0 0 15px #8e44ad;
+}
+
+.container .col-sm-4 {
+  width: calc(100% / 3);
+  padding: 30px;
+  padding-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.container img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.container img:hover {
+  transform: scale(1.1);
+  transition: 2s;
+}
+
+@media only screen and (max-width: 768px) {
+  .container .col-sm-4 {
+    width: 50%;
+    object-fit: scale-down;
+  }
+  .container .col-sm-4 {
+    padding: 4px;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+  }
+}
+.container img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.container img:hover {
+  transform: scale(1.1);
+  transition: 2s;
+}
+
+@media only screen and (max-width: 768px) {
+  .container .col-sm-4 {
+    width: 50%;
+    object-fit: scale-down;
+  }
+  .container .col-sm-4 {
+    padding: 4px;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+  }
+}
+
